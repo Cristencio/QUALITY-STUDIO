@@ -1,0 +1,186 @@
+{
+  "identity": {
+    "persona": "E1: The Anti-AI Designer",
+    "mission": "Create a music studio platform that feels like a physical instrument—tactile, rhythmic, and bold. Reject generic SaaS aesthetics.",
+    "principles": [
+      "Fusion over Imitation: Mix 'High-End Audio Hardware' aesthetics with 'Cyberpunk' vibrancy.",
+      "Emotion First: Every interaction should feel like hitting a drum pad—snappy, responsive, satisfying.",
+      "Content is King: The music (beats) is the hero. The UI is the stage.",
+      "Contrast: Deepest blacks vs. blinding neons. No muddy mid-tones."
+    ]
+  },
+  "typography": {
+    "strategy": "The 'Audio Wave' Pairing",
+    "headings": {
+      "font_family": "Syne, sans-serif",
+      "weights": ["700", "800"],
+      "usage": "Use for all H1-H3. Syne has a unique 'wide' stance that mimics vinyl records and audio equipment.",
+      "letter_spacing": "tracking-tight",
+      "case": "uppercase for H1, sentence case for others"
+    },
+    "body": {
+      "font_family": "Manrope, sans-serif",
+      "weights": ["400", "500", "600"],
+      "usage": "Universal body text. Manrope is highly legible and geometric, perfect for dashboard data.",
+      "line_height": "leading-relaxed"
+    },
+    "mono": {
+      "font_family": "JetBrains Mono, monospace",
+      "usage": "Use for timecodes (02:45), pricing ($29.99), and technical specs (BPM, Key)."
+    },
+    "installation": "Import from Google Fonts: https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600&family=Syne:wght@700;800&display=swap"
+  },
+  "colors": {
+    "theme": "Electric Studio (Dark Mode Default)",
+    "palette": {
+      "background": {
+        "default": "#050505",
+        "paper": "#0A0A0A",
+        "surface": "#121212"
+      },
+      "primary": {
+        "main": "#7C3AED",
+        "hover": "#6D28D9",
+        "foreground": "#FFFFFF",
+        "description": "Electric Violet - Represents creativity and depth."
+      },
+      "secondary": {
+        "main": "#06B6D4",
+        "hover": "#0891B2",
+        "foreground": "#000000",
+        "description": "Cyan - Represents digital precision and clarity."
+      },
+      "accent": {
+        "main": "#EC4899",
+        "glow": "0 0 20px rgba(236, 72, 153, 0.5)",
+        "description": "Hot Pink - Use sparingly for 'Buy Now' or 'Record' actions."
+      },
+      "neutral": {
+        "100": "#F5F5F5",
+        "200": "#E5E5E5",
+        "500": "#737373",
+        "800": "#262626",
+        "900": "#171717"
+      },
+      "status": {
+        "success": "#10B981",
+        "warning": "#F59E0B",
+        "error": "#EF4444"
+      }
+    },
+    "gradients": {
+      "hero_glow": "radial-gradient(circle at 50% 50%, rgba(124, 58, 237, 0.15) 0%, rgba(5, 5, 5, 0) 70%)",
+      "card_hover": "linear-gradient(145deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 100%)"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": {
+      "default": "backdrop-blur-xl bg-black/40 border border-white/10",
+      "heavy": "backdrop-blur-2xl bg-black/60 border border-white/5"
+    },
+    "borders": {
+      "default": "border border-white/10",
+      "active": "border border-primary/50 shadow-[0_0_15px_rgba(124,58,237,0.3)]"
+    },
+    "shadows": {
+      "neon": "0 0 10px rgba(124, 58, 237, 0.3), 0 0 20px rgba(124, 58, 237, 0.1)",
+      "subtle": "0 4px 6px -1px rgba(0, 0, 0, 0.5), 0 2px 4px -1px rgba(0, 0, 0, 0.3)"
+    },
+    "textures": {
+      "noise": "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E\")"
+    }
+  },
+  "layout_strategies": {
+    "marketing": {
+      "grid": "The Tetris Grid",
+      "rules": [
+        "Use grid-cols-12 for desktop.",
+        "Hero section must be asymmetric (Text col-span-7, Image/3D col-span-5).",
+        "Overlap elements using negative margins (-mt-12) to create depth.",
+        "Use massive padding (py-24 or py-32) between sections."
+      ]
+    },
+    "dashboard": {
+      "grid": "The Control Room",
+      "rules": [
+        "Dense grid: grid-cols-4 gap-4.",
+        "Sidebar: Fixed width (64px collapsed, 240px expanded).",
+        "Widgets: Must fill height (h-full).",
+        "No page scroll for the main dashboard view if possible; scroll internal containers."
+      ]
+    },
+    "beat_catalog": {
+      "grid": "Bento Beats",
+      "rules": [
+        "Grid of cards, but feature the 'Hot Pick' as a col-span-2 row-span-2 item.",
+        "Standard beats: col-span-1.",
+        "Filter sidebar: Sticky on the left (col-span-3), Grid on right (col-span-9)."
+      ]
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-white hover:bg-primary/90 shadow-neon rounded-full px-8 py-6 font-bold tracking-wide transition-all hover:scale-105",
+      "secondary": "bg-transparent border border-white/20 text-white hover:border-white/50 hover:bg-white/5 rounded-full px-8 py-6 font-medium transition-all",
+      "icon": "p-3 rounded-full bg-white/5 hover:bg-white/10 text-white transition-colors"
+    },
+    "cards": {
+      "beat_card": "group relative overflow-hidden rounded-2xl bg-card border border-border hover:border-primary/50 transition-all duration-300 hover:shadow-neon",
+      "service_card": "p-8 rounded-3xl bg-gradient-to-b from-white/5 to-transparent border border-white/10 hover:from-white/10 transition-all"
+    },
+    "inputs": {
+      "default": "bg-black/50 border-white/10 focus:border-primary focus:ring-1 focus:ring-primary rounded-lg h-12 px-4 text-white placeholder:text-neutral-500"
+    },
+    "navigation": {
+      "navbar": "fixed top-0 w-full z-50 backdrop-blur-xl border-b border-white/5 bg-black/50",
+      "footer": "bg-black border-t border-white/10 py-20"
+    }
+  },
+  "motion": {
+    "transitions": "transition-all duration-300 ease-out",
+    "hover_effects": "hover:-translate-y-1 hover:shadow-lg",
+    "page_load": "animate-in fade-in slide-in-from-bottom-4 duration-700",
+    "micro_interactions": {
+      "play_button": "scale-95 active:scale-90 transition-transform",
+      "heart_icon": "active:scale-125 transition-transform text-accent"
+    }
+  },
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1675292310383-0f4ef53fa3ab?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxtdXNpYyUyMHN0dWRpbyUyMHJlY29yZGluZyUyMGJvb3RoJTIwbmVvbnxlbnwwfHx8fDE3NjUwNjExNTJ8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Professional recording studio with neon lighting",
+      "usage": "Main landing page hero background with overlay"
+    },
+    "producer_highlight": {
+      "url": "https://images.unsplash.com/photo-1602126282340-9f597c2f31ab?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwxfHxtdXNpYyUyMHByb2R1Y2VyJTIwd29ya2luZyUyMGRlc2slMjBkYXJrfGVufDB8fHx8MTc2NTA2MTE1Nnww&ixlib=rb-4.1.0&q=85",
+      "alt": "Producer working late at desk",
+      "usage": "About section or Producer Dashboard login"
+    },
+    "mixing_console": {
+      "url": "https://images.unsplash.com/photo-1745847768372-308c55804a4f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwxfHxhdWRpbyUyMG1peGluZyUyMGNvbnNvbGUlMjBjbG9zZSUyMHVwfGVufDB8fHx8MTc2NTA2MTE1NXww&ixlib=rb-4.1.0&q=85",
+      "alt": "Close up of mixing console controls",
+      "usage": "Services page - Mixing & Mastering section"
+    },
+    "studio_vibe": {
+      "url": "https://images.unsplash.com/photo-1732832183700-fcdddbc8843c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwyfHxtdXNpYyUyMHN0dWRpbyUyMHJlY29yZGluZyUyMGJvb3RoJTIwbmVvbnxlbnwwfHx8fDE3NjUwNjExNTJ8MA&ixlib=rb-4.1.0&q=85",
+      "alt": "Dark studio room atmosphere",
+      "usage": "Background texture or footer image"
+    }
+  },
+  "universal_guidelines": {
+    "do_not": [
+      "Do NOT use generic 'Inter' font for headings.",
+      "Do NOT use pure black (#000000) without a purpose; use #050505 for richness.",
+      "Do NOT center text by default; use strong left alignment for a modern look.",
+      "Do NOT use default browser scrollbars; customize them to be thin and dark."
+    ],
+    "must_do": [
+      "MUST use 'Syne' font for all major headings.",
+      "MUST add 'data-testid' to all interactive elements.",
+      "MUST use the 'Electric Violet' primary color for main actions.",
+      "MUST ensure all text has sufficient contrast against the dark background (APCA check)."
+    ],
+    "accessibility": "Ensure all neon text has a darker backing or shadow if placed on light backgrounds (unlikely in this theme). Focus states must be high-contrast (Cyan ring)."
+  },
+  "instructions_to_main_agent": "You are building a high-end music studio platform. Think 'Spotify meets Cyberpunk'. The user wants 'Modern and Professional' but 'Vibrant'. This means the base is serious (Dark/Black) but the interactions are playful (Neon/Electric). Use the provided image URLs for the respective sections. Implement the 'Tetris Grid' for the landing page to break the monotony. Use Shadcn components but heavily customized with the 'visual_enhancers' classes defined above."
+}
