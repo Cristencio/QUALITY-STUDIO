@@ -154,11 +154,16 @@ def decode_token(token: str) -> dict:
         raise HTTPException(status_code=401, detail="Token inválido ou expirado")
 
 async def get_current_user(credentials: HTTPAuthorizationCredentials = Depends(security)):
-    payload = decode_token(credentials.credentials)
-    user = await db.usuarios.find_one({"id": payload["user_id"]}, {"_id": 0})
-    if not user:
-        raise HTTPException(status_code=401, detail="Usuário não encontrado")
-    return user
+    try:
+        payload = decode_token(credentials.credentials)
+        user = await db.usuarios.find_one({"id": payload["user_id"]}, {"_id": 0})
+        if not user:
+            raise HTTPException(status_code=401, detail="Usuário não encontrado")
+        return user
+    except HTTPException:
+        raise
+    except Exception:
+        raise HTTPException(status_code=401, detail="Token inválido")
 
 async def get_produtor(user: dict = Depends(get_current_user)):
     if user["role"] not in ["produtor", "admin"]:
